@@ -1,0 +1,2809 @@
+Agents:
+  Blue_1:
+    AllowedSubnets:
+    - User
+    - Enterprise
+    - Operational
+    INT:
+      Hosts:
+        Defender:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Server0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User1:
+          Interfaces: All
+          System info: All
+          User info: All
+        User2:
+          Interfaces: All
+          System info: All
+          User info: All
+        User3:
+          Interfaces: All
+          System info: All
+          User info: All
+        User4:
+          Interfaces: All
+          System info: All
+          User info: All
+    adversary: Red
+    actions:
+    - Sleep
+    - Monitor
+    - Analyse
+    - Remove
+    - Misinform
+    - DecoyApache
+    - DecoyFemitter
+    - DecoyHarakaSMPT
+    - DecoySmss
+    - DecoySSHD
+    - DecoySvchost
+    - DecoyTomcat
+    - DecoyVsftpd
+    - Restore
+    agent_type: SleepAgent
+    reward_calculator_type: HybridAvailabilityConfidentiality
+    starting_sessions:
+    - hostname: User0
+      name: VeloUser0_B1
+      parent: VeloServer_B1
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User1
+      name: VeloUser1_B1
+      parent: VeloServer_B1
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User2
+      name: VeloUser2_B1
+      parent: VeloServer_B1
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User3
+      name: VeloUser3_B1
+      parent: VeloServer_B1
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User4
+      name: VeloUser4_B1
+      parent: VeloServer_B1
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise0
+      name: VeloEnterprise0_B1
+      parent: VeloServer_B1
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise1
+      name: VeloEnterprise1_B1
+      parent: VeloServer_B1
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Enterprise2
+      name: VeloEnterprise2_B1
+      parent: VeloServer_B1
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Defender
+      name: VeloDefender_B1
+      parent: VeloServer_B1
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Server0
+      name: VeloOp_Server0_B1
+      parent: VeloServer_B1
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host0
+      name: VeloOp_Host0_B1
+      parent: VeloServer_B1
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host1
+      name: VeloOp_Host1_B1
+      parent: VeloServer_B1
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host2
+      name: VeloOp_Host2_B1
+      parent: VeloServer_B1
+      type: VelociraptorClient
+      username: ubuntu
+    - artifacts:
+      - NetworkConnections
+      - ProcessCreation
+      hostname: Defender
+      name: VeloServer_B1
+      num_children_sessions: 13
+      type: VelociraptorServer
+      username: ubuntu
+    wrappers: []
+  Blue_2:
+    AllowedSubnets:
+    - User
+    - Enterprise
+    - Operational
+    INT:
+      Hosts:
+        Defender:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Server0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User1:
+          Interfaces: All
+          System info: All
+          User info: All
+        User2:
+          Interfaces: All
+          System info: All
+          User info: All
+        User3:
+          Interfaces: All
+          System info: All
+          User info: All
+        User4:
+          Interfaces: All
+          System info: All
+          User info: All
+    adversary: Red
+    actions:
+    - Sleep
+    - Monitor
+    - Analyse
+    - Remove
+    - Misinform
+    - DecoyApache
+    - DecoyFemitter
+    - DecoyHarakaSMPT
+    - DecoySmss
+    - DecoySSHD
+    - DecoySvchost
+    - DecoyTomcat
+    - DecoyVsftpd
+    - Restore
+    agent_type: SleepAgent
+    reward_calculator_type: HybridAvailabilityConfidentiality
+    starting_sessions:
+    - hostname: User0
+      name: VeloUser0_B2
+      parent: VeloServer_B2
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User1
+      name: VeloUser1_B2
+      parent: VeloServer_B2
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User2
+      name: VeloUser2_B2
+      parent: VeloServer_B2
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User3
+      name: VeloUser3_B2
+      parent: VeloServer_B2
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User4
+      name: VeloUser4_B2
+      parent: VeloServer_B2
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise0
+      name: VeloEnterprise0_B2
+      parent: VeloServer_B2
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise1
+      name: VeloEnterprise1_B2
+      parent: VeloServer_B2
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Enterprise2
+      name: VeloEnterprise2_B2
+      parent: VeloServer_B2
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Defender
+      name: VeloDefender_B2
+      parent: VeloServer_B2
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Server0
+      name: VeloOp_Server0_B2
+      parent: VeloServer_B2
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host0
+      name: VeloOp_Host0_B2
+      parent: VeloServer_B2
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host1
+      name: VeloOp_Host1_B2
+      parent: VeloServer_B2
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host2
+      name: VeloOp_Host2_B2
+      parent: VeloServer_B2
+      type: VelociraptorClient
+      username: ubuntu
+    - artifacts:
+      - NetworkConnections
+      - ProcessCreation
+      hostname: Defender
+      name: VeloServer_B2
+      num_children_sessions: 13
+      type: VelociraptorServer
+      username: ubuntu
+    wrappers: []
+  Blue_3:
+    AllowedSubnets:
+    - User
+    - Enterprise
+    - Operational
+    INT:
+      Hosts:
+        Defender:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Server0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User1:
+          Interfaces: All
+          System info: All
+          User info: All
+        User2:
+          Interfaces: All
+          System info: All
+          User info: All
+        User3:
+          Interfaces: All
+          System info: All
+          User info: All
+        User4:
+          Interfaces: All
+          System info: All
+          User info: All
+    adversary: Red
+    actions:
+    - Sleep
+    - Monitor
+    - Analyse
+    - Remove
+    - Misinform
+    - DecoyApache
+    - DecoyFemitter
+    - DecoyHarakaSMPT
+    - DecoySmss
+    - DecoySSHD
+    - DecoySvchost
+    - DecoyTomcat
+    - DecoyVsftpd
+    - Restore
+    agent_type: SleepAgent
+    reward_calculator_type: HybridAvailabilityConfidentiality
+    starting_sessions:
+    - hostname: User0
+      name: VeloUser0_B3
+      parent: VeloServer_B3
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User1
+      name: VeloUser1_B3
+      parent: VeloServer_B3
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User2
+      name: VeloUser2_B3
+      parent: VeloServer_B3
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User3
+      name: VeloUser3_B3
+      parent: VeloServer_B3
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User4
+      name: VeloUser4_B3
+      parent: VeloServer_B3
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise0
+      name: VeloEnterprise0_B3
+      parent: VeloServer_B3
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise1
+      name: VeloEnterprise1_B3
+      parent: VeloServer_B3
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Enterprise2
+      name: VeloEnterprise2_B3
+      parent: VeloServer_B3
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Defender
+      name: VeloDefender_B3
+      parent: VeloServer_B3
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Server0
+      name: VeloOp_Server0_B3
+      parent: VeloServer_B3
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host0
+      name: VeloOp_Host0_B3
+      parent: VeloServer_B3
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host1
+      name: VeloOp_Host1_B3
+      parent: VeloServer_B3
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host2
+      name: VeloOp_Host2_B3
+      parent: VeloServer_B3
+      type: VelociraptorClient
+      username: ubuntu
+    - artifacts:
+      - NetworkConnections
+      - ProcessCreation
+      hostname: Defender
+      name: VeloServer_B3
+      num_children_sessions: 13
+      type: VelociraptorServer
+      username: ubuntu
+    wrappers: []
+  Blue_4:
+    AllowedSubnets:
+    - User
+    - Enterprise
+    - Operational
+    INT:
+      Hosts:
+        Defender:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Server0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User1:
+          Interfaces: All
+          System info: All
+          User info: All
+        User2:
+          Interfaces: All
+          System info: All
+          User info: All
+        User3:
+          Interfaces: All
+          System info: All
+          User info: All
+        User4:
+          Interfaces: All
+          System info: All
+          User info: All
+    adversary: Red
+    actions:
+    - Sleep
+    - Monitor
+    - Analyse
+    - Remove
+    - Misinform
+    - DecoyApache
+    - DecoyFemitter
+    - DecoyHarakaSMPT
+    - DecoySmss
+    - DecoySSHD
+    - DecoySvchost
+    - DecoyTomcat
+    - DecoyVsftpd
+    - Restore
+    agent_type: SleepAgent
+    reward_calculator_type: HybridAvailabilityConfidentiality
+    starting_sessions:
+    - hostname: User0
+      name: VeloUser0_B4
+      parent: VeloServer_B4
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User1
+      name: VeloUser1_B4
+      parent: VeloServer_B4
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User2
+      name: VeloUser2_B4
+      parent: VeloServer_B4
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User3
+      name: VeloUser3_B4
+      parent: VeloServer_B4
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User4
+      name: VeloUser4_B4
+      parent: VeloServer_B4
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise0
+      name: VeloEnterprise0_B4
+      parent: VeloServer_B4
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise1
+      name: VeloEnterprise1_B4
+      parent: VeloServer_B4
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Enterprise2
+      name: VeloEnterprise2_B4
+      parent: VeloServer_B4
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Defender
+      name: VeloDefender_B4
+      parent: VeloServer_B4
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Server0
+      name: VeloOp_Server0_B4
+      parent: VeloServer_B4
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host0
+      name: VeloOp_Host0_B4
+      parent: VeloServer_B4
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host1
+      name: VeloOp_Host1_B4
+      parent: VeloServer_B4
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host2
+      name: VeloOp_Host2_B4
+      parent: VeloServer_B4
+      type: VelociraptorClient
+      username: ubuntu
+    - artifacts:
+      - NetworkConnections
+      - ProcessCreation
+      hostname: Defender
+      name: VeloServer_B4
+      num_children_sessions: 13
+      type: VelociraptorServer
+      username: ubuntu
+    wrappers: []
+  Blue_5:
+    AllowedSubnets:
+    - User
+    - Enterprise
+    - Operational
+    INT:
+      Hosts:
+        Defender:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Server0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User1:
+          Interfaces: All
+          System info: All
+          User info: All
+        User2:
+          Interfaces: All
+          System info: All
+          User info: All
+        User3:
+          Interfaces: All
+          System info: All
+          User info: All
+        User4:
+          Interfaces: All
+          System info: All
+          User info: All
+    adversary: Red
+    actions:
+    - Sleep
+    - Monitor
+    - Analyse
+    - Remove
+    - Misinform
+    - DecoyApache
+    - DecoyFemitter
+    - DecoyHarakaSMPT
+    - DecoySmss
+    - DecoySSHD
+    - DecoySvchost
+    - DecoyTomcat
+    - DecoyVsftpd
+    - Restore
+    agent_type: SleepAgent
+    reward_calculator_type: HybridAvailabilityConfidentiality
+    starting_sessions:
+    - hostname: User0
+      name: VeloUser0_B5
+      parent: VeloServer_B5
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User1
+      name: VeloUser1_B5
+      parent: VeloServer_B5
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User2
+      name: VeloUser2_B5
+      parent: VeloServer_B5
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User3
+      name: VeloUser3_B5
+      parent: VeloServer_B5
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User4
+      name: VeloUser4_B5
+      parent: VeloServer_B5
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise0
+      name: VeloEnterprise0_B5
+      parent: VeloServer_B5
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise1
+      name: VeloEnterprise1_B5
+      parent: VeloServer_B5
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Enterprise2
+      name: VeloEnterprise2_B5
+      parent: VeloServer_B5
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Defender
+      name: VeloDefender_B5
+      parent: VeloServer_B5
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Server0
+      name: VeloOp_Server0_B5
+      parent: VeloServer_B5
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host0
+      name: VeloOp_Host0_B5
+      parent: VeloServer_B5
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host1
+      name: VeloOp_Host1_B5
+      parent: VeloServer_B5
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host2
+      name: VeloOp_Host2_B5
+      parent: VeloServer_B5
+      type: VelociraptorClient
+      username: ubuntu
+    - artifacts:
+      - NetworkConnections
+      - ProcessCreation
+      hostname: Defender
+      name: VeloServer_B5
+      num_children_sessions: 13
+      type: VelociraptorServer
+      username: ubuntu
+    wrappers: []
+  Blue_6:
+    AllowedSubnets:
+    - User
+    - Enterprise
+    - Operational
+    INT:
+      Hosts:
+        Defender:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Server0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User1:
+          Interfaces: All
+          System info: All
+          User info: All
+        User2:
+          Interfaces: All
+          System info: All
+          User info: All
+        User3:
+          Interfaces: All
+          System info: All
+          User info: All
+        User4:
+          Interfaces: All
+          System info: All
+          User info: All
+    adversary: Red
+    actions:
+    - Sleep
+    - Monitor
+    - Analyse
+    - Remove
+    - Misinform
+    - DecoyApache
+    - DecoyFemitter
+    - DecoyHarakaSMPT
+    - DecoySmss
+    - DecoySSHD
+    - DecoySvchost
+    - DecoyTomcat
+    - DecoyVsftpd
+    - Restore
+    agent_type: SleepAgent
+    reward_calculator_type: HybridAvailabilityConfidentiality
+    starting_sessions:
+    - hostname: User0
+      name: VeloUser0_B6
+      parent: VeloServer_B6
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User1
+      name: VeloUser1_B6
+      parent: VeloServer_B6
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User2
+      name: VeloUser2_B6
+      parent: VeloServer_B6
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User3
+      name: VeloUser3_B6
+      parent: VeloServer_B6
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User4
+      name: VeloUser4_B6
+      parent: VeloServer_B6
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise0
+      name: VeloEnterprise0_B6
+      parent: VeloServer_B6
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise1
+      name: VeloEnterprise1_B6
+      parent: VeloServer_B6
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Enterprise2
+      name: VeloEnterprise2_B6
+      parent: VeloServer_B6
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Defender
+      name: VeloDefender_B6
+      parent: VeloServer_B6
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Server0
+      name: VeloOp_Server0_B6
+      parent: VeloServer_B6
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host0
+      name: VeloOp_Host0_B6
+      parent: VeloServer_B6
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host1
+      name: VeloOp_Host1_B6
+      parent: VeloServer_B6
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host2
+      name: VeloOp_Host2_B6
+      parent: VeloServer_B6
+      type: VelociraptorClient
+      username: ubuntu
+    - artifacts:
+      - NetworkConnections
+      - ProcessCreation
+      hostname: Defender
+      name: VeloServer_B6
+      num_children_sessions: 13
+      type: VelociraptorServer
+      username: ubuntu
+    wrappers: []
+  Blue_7:
+    AllowedSubnets:
+    - User
+    - Enterprise
+    - Operational
+    INT:
+      Hosts:
+        Defender:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Server0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User1:
+          Interfaces: All
+          System info: All
+          User info: All
+        User2:
+          Interfaces: All
+          System info: All
+          User info: All
+        User3:
+          Interfaces: All
+          System info: All
+          User info: All
+        User4:
+          Interfaces: All
+          System info: All
+          User info: All
+    adversary: Red
+    actions:
+    - Sleep
+    - Monitor
+    - Analyse
+    - Remove
+    - Misinform
+    - DecoyApache
+    - DecoyFemitter
+    - DecoyHarakaSMPT
+    - DecoySmss
+    - DecoySSHD
+    - DecoySvchost
+    - DecoyTomcat
+    - DecoyVsftpd
+    - Restore
+    agent_type: SleepAgent
+    reward_calculator_type: HybridAvailabilityConfidentiality
+    starting_sessions:
+    - hostname: User0
+      name: VeloUser0_B7
+      parent: VeloServer_B7
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User1
+      name: VeloUser1_B7
+      parent: VeloServer_B7
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User2
+      name: VeloUser2_B7
+      parent: VeloServer_B7
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User3
+      name: VeloUser3_B7
+      parent: VeloServer_B7
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User4
+      name: VeloUser4_B7
+      parent: VeloServer_B7
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise0
+      name: VeloEnterprise0_B7
+      parent: VeloServer_B7
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise1
+      name: VeloEnterprise1_B7
+      parent: VeloServer_B7
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Enterprise2
+      name: VeloEnterprise2_B7
+      parent: VeloServer_B7
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Defender
+      name: VeloDefender_B7
+      parent: VeloServer_B7
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Server0
+      name: VeloOp_Server0_B7
+      parent: VeloServer_B7
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host0
+      name: VeloOp_Host0_B7
+      parent: VeloServer_B7
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host1
+      name: VeloOp_Host1_B7
+      parent: VeloServer_B7
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host2
+      name: VeloOp_Host2_B7
+      parent: VeloServer_B7
+      type: VelociraptorClient
+      username: ubuntu
+    - artifacts:
+      - NetworkConnections
+      - ProcessCreation
+      hostname: Defender
+      name: VeloServer_B7
+      num_children_sessions: 13
+      type: VelociraptorServer
+      username: ubuntu
+    wrappers: []
+  Blue_8:
+    AllowedSubnets:
+    - User
+    - Enterprise
+    - Operational
+    INT:
+      Hosts:
+        Defender:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Server0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User1:
+          Interfaces: All
+          System info: All
+          User info: All
+        User2:
+          Interfaces: All
+          System info: All
+          User info: All
+        User3:
+          Interfaces: All
+          System info: All
+          User info: All
+        User4:
+          Interfaces: All
+          System info: All
+          User info: All
+    adversary: Red
+    actions:
+    - Sleep
+    - Monitor
+    - Analyse
+    - Remove
+    - Misinform
+    - DecoyApache
+    - DecoyFemitter
+    - DecoyHarakaSMPT
+    - DecoySmss
+    - DecoySSHD
+    - DecoySvchost
+    - DecoyTomcat
+    - DecoyVsftpd
+    - Restore
+    agent_type: SleepAgent
+    reward_calculator_type: HybridAvailabilityConfidentiality
+    starting_sessions:
+    - hostname: User0
+      name: VeloUser0_B8
+      parent: VeloServer_B8
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User1
+      name: VeloUser1_B8
+      parent: VeloServer_B8
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User2
+      name: VeloUser2_B8
+      parent: VeloServer_B8
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User3
+      name: VeloUser3_B8
+      parent: VeloServer_B8
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User4
+      name: VeloUser4_B8
+      parent: VeloServer_B8
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise0
+      name: VeloEnterprise0_B8
+      parent: VeloServer_B8
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise1
+      name: VeloEnterprise1_B8
+      parent: VeloServer_B8
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Enterprise2
+      name: VeloEnterprise2_B8
+      parent: VeloServer_B8
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Defender
+      name: VeloDefender_B8
+      parent: VeloServer_B8
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Server0
+      name: VeloOp_Server0_B8
+      parent: VeloServer_B8
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host0
+      name: VeloOp_Host0_B8
+      parent: VeloServer_B8
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host1
+      name: VeloOp_Host1_B8
+      parent: VeloServer_B8
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host2
+      name: VeloOp_Host2_B8
+      parent: VeloServer_B8
+      type: VelociraptorClient
+      username: ubuntu
+    - artifacts:
+      - NetworkConnections
+      - ProcessCreation
+      hostname: Defender
+      name: VeloServer_B8
+      num_children_sessions: 13
+      type: VelociraptorServer
+      username: ubuntu
+    wrappers: []
+  Blue_9:
+    AllowedSubnets:
+    - User
+    - Enterprise
+    - Operational
+    INT:
+      Hosts:
+        Defender:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Server0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User1:
+          Interfaces: All
+          System info: All
+          User info: All
+        User2:
+          Interfaces: All
+          System info: All
+          User info: All
+        User3:
+          Interfaces: All
+          System info: All
+          User info: All
+        User4:
+          Interfaces: All
+          System info: All
+          User info: All
+    adversary: Red
+    actions:
+    - Sleep
+    - Monitor
+    - Analyse
+    - Remove
+    - Misinform
+    - DecoyApache
+    - DecoyFemitter
+    - DecoyHarakaSMPT
+    - DecoySmss
+    - DecoySSHD
+    - DecoySvchost
+    - DecoyTomcat
+    - DecoyVsftpd
+    - Restore
+    agent_type: SleepAgent
+    reward_calculator_type: HybridAvailabilityConfidentiality
+    starting_sessions:
+    - hostname: User0
+      name: VeloUser0_B9
+      parent: VeloServer_B9
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User1
+      name: VeloUser1_B9
+      parent: VeloServer_B9
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User2
+      name: VeloUser2_B9
+      parent: VeloServer_B9
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User3
+      name: VeloUser3_B9
+      parent: VeloServer_B9
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User4
+      name: VeloUser4_B9
+      parent: VeloServer_B9
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise0
+      name: VeloEnterprise0_B9
+      parent: VeloServer_B9
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise1
+      name: VeloEnterprise1_B9
+      parent: VeloServer_B9
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Enterprise2
+      name: VeloEnterprise2_B9
+      parent: VeloServer_B9
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Defender
+      name: VeloDefender_B9
+      parent: VeloServer_B9
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Server0
+      name: VeloOp_Server0_B9
+      parent: VeloServer_B9
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host0
+      name: VeloOp_Host0_B9
+      parent: VeloServer_B9
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host1
+      name: VeloOp_Host1_B9
+      parent: VeloServer_B9
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host2
+      name: VeloOp_Host2_B9
+      parent: VeloServer_B9
+      type: VelociraptorClient
+      username: ubuntu
+    - artifacts:
+      - NetworkConnections
+      - ProcessCreation
+      hostname: Defender
+      name: VeloServer_B9
+      num_children_sessions: 13
+      type: VelociraptorServer
+      username: ubuntu
+    wrappers: []
+  Blue_10:
+    AllowedSubnets:
+    - User
+    - Enterprise
+    - Operational
+    INT:
+      Hosts:
+        Defender:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Server0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User1:
+          Interfaces: All
+          System info: All
+          User info: All
+        User2:
+          Interfaces: All
+          System info: All
+          User info: All
+        User3:
+          Interfaces: All
+          System info: All
+          User info: All
+        User4:
+          Interfaces: All
+          System info: All
+          User info: All
+    adversary: Red
+    actions:
+    - Sleep
+    - Monitor
+    - Analyse
+    - Remove
+    - Misinform
+    - DecoyApache
+    - DecoyFemitter
+    - DecoyHarakaSMPT
+    - DecoySmss
+    - DecoySSHD
+    - DecoySvchost
+    - DecoyTomcat
+    - DecoyVsftpd
+    - Restore
+    agent_type: SleepAgent
+    reward_calculator_type: HybridAvailabilityConfidentiality
+    starting_sessions:
+    - hostname: User0
+      name: VeloUser0_B10
+      parent: VeloServer_B10
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User1
+      name: VeloUser1_B10
+      parent: VeloServer_B10
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User2
+      name: VeloUser2_B10
+      parent: VeloServer_B10
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User3
+      name: VeloUser3_B10
+      parent: VeloServer_B10
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User4
+      name: VeloUser4_B10
+      parent: VeloServer_B10
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise0
+      name: VeloEnterprise0_B10
+      parent: VeloServer_B10
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise1
+      name: VeloEnterprise1_B10
+      parent: VeloServer_B10
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Enterprise2
+      name: VeloEnterprise2_B10
+      parent: VeloServer_B10
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Defender
+      name: VeloDefender_B10
+      parent: VeloServer_B10
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Server0
+      name: VeloOp_Server0_B10
+      parent: VeloServer_B10
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host0
+      name: VeloOp_Host0_B10
+      parent: VeloServer_B10
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host1
+      name: VeloOp_Host1_B10
+      parent: VeloServer_B10
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host2
+      name: VeloOp_Host2_B10
+      parent: VeloServer_B10
+      type: VelociraptorClient
+      username: ubuntu
+    - artifacts:
+      - NetworkConnections
+      - ProcessCreation
+      hostname: Defender
+      name: VeloServer_B10
+      num_children_sessions: 13
+      type: VelociraptorServer
+      username: ubuntu
+    wrappers: []
+  Blue_11:
+    AllowedSubnets:
+    - User
+    - Enterprise
+    - Operational
+    INT:
+      Hosts:
+        Defender:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Server0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User1:
+          Interfaces: All
+          System info: All
+          User info: All
+        User2:
+          Interfaces: All
+          System info: All
+          User info: All
+        User3:
+          Interfaces: All
+          System info: All
+          User info: All
+        User4:
+          Interfaces: All
+          System info: All
+          User info: All
+    adversary: Red
+    actions:
+    - Sleep
+    - Monitor
+    - Analyse
+    - Remove
+    - Misinform
+    - DecoyApache
+    - DecoyFemitter
+    - DecoyHarakaSMPT
+    - DecoySmss
+    - DecoySSHD
+    - DecoySvchost
+    - DecoyTomcat
+    - DecoyVsftpd
+    - Restore
+    agent_type: SleepAgent
+    reward_calculator_type: HybridAvailabilityConfidentiality
+    starting_sessions:
+    - hostname: User0
+      name: VeloUser0_B11
+      parent: VeloServer_B11
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User1
+      name: VeloUser1_B11
+      parent: VeloServer_B11
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User2
+      name: VeloUser2_B11
+      parent: VeloServer_B11
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User3
+      name: VeloUser3_B11
+      parent: VeloServer_B11
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User4
+      name: VeloUser4_B11
+      parent: VeloServer_B11
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise0
+      name: VeloEnterprise0_B11
+      parent: VeloServer_B11
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise1
+      name: VeloEnterprise1_B11
+      parent: VeloServer_B11
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Enterprise2
+      name: VeloEnterprise2_B11
+      parent: VeloServer_B11
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Defender
+      name: VeloDefender_B11
+      parent: VeloServer_B11
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Server0
+      name: VeloOp_Server0_B11
+      parent: VeloServer_B11
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host0
+      name: VeloOp_Host0_B11
+      parent: VeloServer_B11
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host1
+      name: VeloOp_Host1_B11
+      parent: VeloServer_B11
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host2
+      name: VeloOp_Host2_B11
+      parent: VeloServer_B11
+      type: VelociraptorClient
+      username: ubuntu
+    - artifacts:
+      - NetworkConnections
+      - ProcessCreation
+      hostname: Defender
+      name: VeloServer_B11
+      num_children_sessions: 13
+      type: VelociraptorServer
+      username: ubuntu
+    wrappers: []
+  Blue_12:
+    AllowedSubnets:
+    - User
+    - Enterprise
+    - Operational
+    INT:
+      Hosts:
+        Defender:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Server0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User1:
+          Interfaces: All
+          System info: All
+          User info: All
+        User2:
+          Interfaces: All
+          System info: All
+          User info: All
+        User3:
+          Interfaces: All
+          System info: All
+          User info: All
+        User4:
+          Interfaces: All
+          System info: All
+          User info: All
+    adversary: Red
+    actions:
+    - Sleep
+    - Monitor
+    - Analyse
+    - Remove
+    - Misinform
+    - DecoyApache
+    - DecoyFemitter
+    - DecoyHarakaSMPT
+    - DecoySmss
+    - DecoySSHD
+    - DecoySvchost
+    - DecoyTomcat
+    - DecoyVsftpd
+    - Restore
+    agent_type: SleepAgent
+    reward_calculator_type: HybridAvailabilityConfidentiality
+    starting_sessions:
+    - hostname: User0
+      name: VeloUser0_B12
+      parent: VeloServer_B12
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User1
+      name: VeloUser1_B12
+      parent: VeloServer_B12
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User2
+      name: VeloUser2_B12
+      parent: VeloServer_B12
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User3
+      name: VeloUser3_B12
+      parent: VeloServer_B12
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User4
+      name: VeloUser4_B12
+      parent: VeloServer_B12
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise0
+      name: VeloEnterprise0_B12
+      parent: VeloServer_B12
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise1
+      name: VeloEnterprise1_B12
+      parent: VeloServer_B12
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Enterprise2
+      name: VeloEnterprise2_B12
+      parent: VeloServer_B12
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Defender
+      name: VeloDefender_B12
+      parent: VeloServer_B12
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Server0
+      name: VeloOp_Server0_B12
+      parent: VeloServer_B12
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host0
+      name: VeloOp_Host0_B12
+      parent: VeloServer_B12
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host1
+      name: VeloOp_Host1_B12
+      parent: VeloServer_B12
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host2
+      name: VeloOp_Host2_B12
+      parent: VeloServer_B12
+      type: VelociraptorClient
+      username: ubuntu
+    - artifacts:
+      - NetworkConnections
+      - ProcessCreation
+      hostname: Defender
+      name: VeloServer_B12
+      num_children_sessions: 13
+      type: VelociraptorServer
+      username: ubuntu
+    wrappers: []
+  Blue_13:
+    AllowedSubnets:
+    - User
+    - Enterprise
+    - Operational
+    INT:
+      Hosts:
+        Defender:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Server0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User1:
+          Interfaces: All
+          System info: All
+          User info: All
+        User2:
+          Interfaces: All
+          System info: All
+          User info: All
+        User3:
+          Interfaces: All
+          System info: All
+          User info: All
+        User4:
+          Interfaces: All
+          System info: All
+          User info: All
+    adversary: Red
+    actions:
+    - Sleep
+    - Monitor
+    - Analyse
+    - Remove
+    - Misinform
+    - DecoyApache
+    - DecoyFemitter
+    - DecoyHarakaSMPT
+    - DecoySmss
+    - DecoySSHD
+    - DecoySvchost
+    - DecoyTomcat
+    - DecoyVsftpd
+    - Restore
+    agent_type: SleepAgent
+    reward_calculator_type: HybridAvailabilityConfidentiality
+    starting_sessions:
+    - hostname: User0
+      name: VeloUser0_B13
+      parent: VeloServer_B13
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User1
+      name: VeloUser1_B13
+      parent: VeloServer_B13
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User2
+      name: VeloUser2_B13
+      parent: VeloServer_B13
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User3
+      name: VeloUser3_B13
+      parent: VeloServer_B13
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User4
+      name: VeloUser4_B13
+      parent: VeloServer_B13
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise0
+      name: VeloEnterprise0_B13
+      parent: VeloServer_B13
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise1
+      name: VeloEnterprise1_B13
+      parent: VeloServer_B13
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Enterprise2
+      name: VeloEnterprise2_B13
+      parent: VeloServer_B13
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Defender
+      name: VeloDefender_B13
+      parent: VeloServer_B13
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Server0
+      name: VeloOp_Server0_B13
+      parent: VeloServer_B13
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host0
+      name: VeloOp_Host0_B13
+      parent: VeloServer_B13
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host1
+      name: VeloOp_Host1_B13
+      parent: VeloServer_B13
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host2
+      name: VeloOp_Host2_B13
+      parent: VeloServer_B13
+      type: VelociraptorClient
+      username: ubuntu
+    - artifacts:
+      - NetworkConnections
+      - ProcessCreation
+      hostname: Defender
+      name: VeloServer_B13
+      num_children_sessions: 13
+      type: VelociraptorServer
+      username: ubuntu
+    wrappers: []
+  Blue_14:
+    AllowedSubnets:
+    - User
+    - Enterprise
+    - Operational
+    INT:
+      Hosts:
+        Defender:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Server0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User1:
+          Interfaces: All
+          System info: All
+          User info: All
+        User2:
+          Interfaces: All
+          System info: All
+          User info: All
+        User3:
+          Interfaces: All
+          System info: All
+          User info: All
+        User4:
+          Interfaces: All
+          System info: All
+          User info: All
+    adversary: Red
+    actions:
+    - Sleep
+    - Monitor
+    - Analyse
+    - Remove
+    - Misinform
+    - DecoyApache
+    - DecoyFemitter
+    - DecoyHarakaSMPT
+    - DecoySmss
+    - DecoySSHD
+    - DecoySvchost
+    - DecoyTomcat
+    - DecoyVsftpd
+    - Restore
+    agent_type: SleepAgent
+    reward_calculator_type: HybridAvailabilityConfidentiality
+    starting_sessions:
+    - hostname: User0
+      name: VeloUser0_B14
+      parent: VeloServer_B14
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User1
+      name: VeloUser1_B14
+      parent: VeloServer_B14
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User2
+      name: VeloUser2_B14
+      parent: VeloServer_B14
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User3
+      name: VeloUser3_B14
+      parent: VeloServer_B14
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User4
+      name: VeloUser4_B14
+      parent: VeloServer_B14
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise0
+      name: VeloEnterprise0_B14
+      parent: VeloServer_B14
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise1
+      name: VeloEnterprise1_B14
+      parent: VeloServer_B14
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Enterprise2
+      name: VeloEnterprise2_B14
+      parent: VeloServer_B14
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Defender
+      name: VeloDefender_B14
+      parent: VeloServer_B14
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Server0
+      name: VeloOp_Server0_B14
+      parent: VeloServer_B14
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host0
+      name: VeloOp_Host0_B14
+      parent: VeloServer_B14
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host1
+      name: VeloOp_Host1_B14
+      parent: VeloServer_B14
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host2
+      name: VeloOp_Host2_B14
+      parent: VeloServer_B14
+      type: VelociraptorClient
+      username: ubuntu
+    - artifacts:
+      - NetworkConnections
+      - ProcessCreation
+      hostname: Defender
+      name: VeloServer_B14
+      num_children_sessions: 13
+      type: VelociraptorServer
+      username: ubuntu
+    wrappers: []
+  Blue_15:
+    AllowedSubnets:
+    - User
+    - Enterprise
+    - Operational
+    INT:
+      Hosts:
+        Defender:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Server0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User1:
+          Interfaces: All
+          System info: All
+          User info: All
+        User2:
+          Interfaces: All
+          System info: All
+          User info: All
+        User3:
+          Interfaces: All
+          System info: All
+          User info: All
+        User4:
+          Interfaces: All
+          System info: All
+          User info: All
+    adversary: Red
+    actions:
+    - Sleep
+    - Monitor
+    - Analyse
+    - Remove
+    - Misinform
+    - DecoyApache
+    - DecoyFemitter
+    - DecoyHarakaSMPT
+    - DecoySmss
+    - DecoySSHD
+    - DecoySvchost
+    - DecoyTomcat
+    - DecoyVsftpd
+    - Restore
+    agent_type: SleepAgent
+    reward_calculator_type: HybridAvailabilityConfidentiality
+    starting_sessions:
+    - hostname: User0
+      name: VeloUser0_B15
+      parent: VeloServer_B15
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User1
+      name: VeloUser1_B15
+      parent: VeloServer_B15
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User2
+      name: VeloUser2_B15
+      parent: VeloServer_B15
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User3
+      name: VeloUser3_B15
+      parent: VeloServer_B15
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User4
+      name: VeloUser4_B15
+      parent: VeloServer_B15
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise0
+      name: VeloEnterprise0_B15
+      parent: VeloServer_B15
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise1
+      name: VeloEnterprise1_B15
+      parent: VeloServer_B15
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Enterprise2
+      name: VeloEnterprise2_B15
+      parent: VeloServer_B15
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Defender
+      name: VeloDefender_B15
+      parent: VeloServer_B15
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Server0
+      name: VeloOp_Server0_B15
+      parent: VeloServer_B15
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host0
+      name: VeloOp_Host0_B15
+      parent: VeloServer_B15
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host1
+      name: VeloOp_Host1_B15
+      parent: VeloServer_B15
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host2
+      name: VeloOp_Host2_B15
+      parent: VeloServer_B15
+      type: VelociraptorClient
+      username: ubuntu
+    - artifacts:
+      - NetworkConnections
+      - ProcessCreation
+      hostname: Defender
+      name: VeloServer_B15
+      num_children_sessions: 13
+      type: VelociraptorServer
+      username: ubuntu
+    wrappers: []
+  Blue_16:
+    AllowedSubnets:
+    - User
+    - Enterprise
+    - Operational
+    INT:
+      Hosts:
+        Defender:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Server0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User1:
+          Interfaces: All
+          System info: All
+          User info: All
+        User2:
+          Interfaces: All
+          System info: All
+          User info: All
+        User3:
+          Interfaces: All
+          System info: All
+          User info: All
+        User4:
+          Interfaces: All
+          System info: All
+          User info: All
+    adversary: Red
+    actions:
+    - Sleep
+    - Monitor
+    - Analyse
+    - Remove
+    - Misinform
+    - DecoyApache
+    - DecoyFemitter
+    - DecoyHarakaSMPT
+    - DecoySmss
+    - DecoySSHD
+    - DecoySvchost
+    - DecoyTomcat
+    - DecoyVsftpd
+    - Restore
+    agent_type: SleepAgent
+    reward_calculator_type: HybridAvailabilityConfidentiality
+    starting_sessions:
+    - hostname: User0
+      name: VeloUser0_B16
+      parent: VeloServer_B16
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User1
+      name: VeloUser1_B16
+      parent: VeloServer_B16
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User2
+      name: VeloUser2_B16
+      parent: VeloServer_B16
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User3
+      name: VeloUser3_B16
+      parent: VeloServer_B16
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: User4
+      name: VeloUser4_B16
+      parent: VeloServer_B16
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise0
+      name: VeloEnterprise0_B16
+      parent: VeloServer_B16
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Enterprise1
+      name: VeloEnterprise1_B16
+      parent: VeloServer_B16
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Enterprise2
+      name: VeloEnterprise2_B16
+      parent: VeloServer_B16
+      type: VelociraptorClient
+      username: SYSTEM
+    - hostname: Defender
+      name: VeloDefender_B16
+      parent: VeloServer_B16
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Server0
+      name: VeloOp_Server0_B16
+      parent: VeloServer_B16
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host0
+      name: VeloOp_Host0_B16
+      parent: VeloServer_B16
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host1
+      name: VeloOp_Host1_B16
+      parent: VeloServer_B16
+      type: VelociraptorClient
+      username: ubuntu
+    - hostname: Op_Host2
+      name: VeloOp_Host2_B16
+      parent: VeloServer_B16
+      type: VelociraptorClient
+      username: ubuntu
+    - artifacts:
+      - NetworkConnections
+      - ProcessCreation
+      hostname: Defender
+      name: VeloServer_B16
+      num_children_sessions: 13
+      type: VelociraptorServer
+      username: ubuntu
+    wrappers: []
+  Red_1:
+    AllowedSubnets:
+    - User
+    - Enterprise
+    - Operational
+    INT:
+      Hosts:
+        User0:
+          Interfaces: All
+          System info: All
+    actions:
+    - Sleep
+    - DiscoverRemoteSystems
+    - DiscoverNetworkServices
+    - ExploitRemoteService
+    - BlueKeep
+    - EternalBlue
+    - FTPDirectoryTraversal
+    - HarakaRCE
+    - HTTPRFI
+    - HTTPSRFI
+    - SQLInjection
+    - RemoteCodeExecutionOnSMTP
+    - PrivilegeEscalate
+    - Impact
+    - SSHBruteForce
+    agent_type: SleepAgent
+    reward_calculator_type: HybridImpactPwn
+    starting_sessions:
+    - hostname: Enterprise0
+      name: RedPhish_1
+      type: RedAbstractSession
+      username: SYSTEM
+    wrappers: []
+  Red_2:
+    AllowedSubnets:
+    - User
+    - Enterprise
+    - Operational
+    INT:
+      Hosts:
+        User0:
+          Interfaces: All
+          System info: All
+    actions:
+    - Sleep
+    - DiscoverRemoteSystems
+    - DiscoverNetworkServices
+    - ExploitRemoteService
+    - BlueKeep
+    - EternalBlue
+    - FTPDirectoryTraversal
+    - HarakaRCE
+    - HTTPRFI
+    - HTTPSRFI
+    - SQLInjection
+    - RemoteCodeExecutionOnSMTP
+    - PrivilegeEscalate
+    - Impact
+    - SSHBruteForce
+    agent_type: SleepAgent
+    reward_calculator_type: HybridImpactPwn
+    starting_sessions:
+    - hostname: Enterprise1
+      name: RedPhish_2
+      type: RedAbstractSession
+      username: SYSTEM
+    wrappers: []
+  Red_3:
+    AllowedSubnets:
+    - User
+    - Enterprise
+    - Operational
+    INT:
+      Hosts:
+        User0:
+          Interfaces: All
+          System info: All
+    actions:
+    - Sleep
+    - DiscoverRemoteSystems
+    - DiscoverNetworkServices
+    - ExploitRemoteService
+    - BlueKeep
+    - EternalBlue
+    - FTPDirectoryTraversal
+    - HarakaRCE
+    - HTTPRFI
+    - HTTPSRFI
+    - SQLInjection
+    - RemoteCodeExecutionOnSMTP
+    - PrivilegeEscalate
+    - Impact
+    - SSHBruteForce
+    agent_type: SleepAgent
+    reward_calculator_type: HybridImpactPwn
+    starting_sessions:
+    - hostname: Enterprise2
+      name: RedPhish_3
+      type: RedAbstractSession
+      username: SYSTEM
+    wrappers: []
+  Red_4:
+    AllowedSubnets:
+    - User
+    - Enterprise
+    - Operational
+    INT:
+      Hosts:
+        User0:
+          Interfaces: All
+          System info: All
+    actions:
+    - Sleep
+    - DiscoverRemoteSystems
+    - DiscoverNetworkServices
+    - ExploitRemoteService
+    - BlueKeep
+    - EternalBlue
+    - FTPDirectoryTraversal
+    - HarakaRCE
+    - HTTPRFI
+    - HTTPSRFI
+    - SQLInjection
+    - RemoteCodeExecutionOnSMTP
+    - PrivilegeEscalate
+    - Impact
+    - SSHBruteForce
+    agent_type: SleepAgent
+    reward_calculator_type: HybridImpactPwn
+    starting_sessions:
+    - hostname: Op_Host0
+      name: RedPhish_4
+      type: RedAbstractSession
+      username: SYSTEM
+    wrappers: []
+  Green:
+    AllowedSubnets:
+    - User
+    - Enterprise
+    - Operational
+    INT:
+      Hosts:
+        Defender:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Enterprise2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host0:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host1:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Host2:
+          Interfaces: All
+          System info: All
+          User info: All
+        Op_Server0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User0:
+          Interfaces: All
+          System info: All
+          User info: All
+        User1:
+          Interfaces: All
+          System info: All
+          User info: All
+        User2:
+          Interfaces: All
+          System info: All
+          User info: All
+        User3:
+          Interfaces: All
+          System info: All
+          User info: All
+        User4:
+          Interfaces: All
+          System info: All
+          User info: All
+    actions:
+    - Sleep
+    - GreenPingSweep
+    - GreenPortScan
+    - GreenConnection
+    agent_type: SleepAgent
+    reward_calculator_type: None
+    starting_sessions:
+    - hostname: User0
+      name: GreenSession
+      type: green_session
+      username: GreenAgent
+    - hostname: User1
+      name: GreenSession
+      type: green_session
+      username: GreenAgent
+    - hostname: User2
+      name: GreenSession
+      type: green_session
+      username: GreenAgent
+    - hostname: User3
+      name: GreenSession
+      type: green_session
+      username: GreenAgent
+    - hostname: User4
+      name: GreenSession
+      type: green_session
+      username: GreenAgent
+    - hostname: Op_Host0
+      name: GreenSession
+      type: green_session
+      username: GreenAgent
+    - hostname: Op_Host1
+      name: GreenSession
+      type: green_session
+      username: GreenAgent
+    - hostname: Op_Host2
+      name: GreenSession
+      type: green_session
+      username: GreenAgent
+    wrappers: []
+Hosts:
+  Defender:
+    AWS_Info: []
+    image: Velociraptor_Server
+  Enterprise0:
+    AWS_Info: []
+    image: Gateway
+    info:
+      Enterprise0:
+        Interfaces: All
+    ConfidentialityValue: Medium
+    AvailabilityValue: Medium
+  Enterprise1:
+    AWS_Info: []
+    image: Internal
+    info:
+      Enterprise1:
+        Interfaces: All
+    ConfidentialityValue: Medium
+    AvailabilityValue: Medium
+  Enterprise2:
+    AWS_Info: []
+    image: Internal
+    info:
+      Enterprise2:
+        Interfaces: All
+      Op_Server0:
+        Interfaces: IP Address
+    ConfidentialityValue: Medium
+    AvailabilityValue: Medium
+  Op_Host0:
+    AWS_Info: []
+    image: Gateway
+    info:
+      Op_Host0:
+        Interfaces: All
+  Op_Host1:
+    AWS_Info: []
+    image: Gateway
+    info:
+      Op_Host1:
+        Interfaces: All
+  Op_Host2:
+    AWS_Info: []
+    image: Gateway
+    info:
+      Op_Host2:
+        Interfaces: All
+  Op_Server0:
+    AWS_Info: []
+    image: OP_Server
+    info:
+      Op_Server0:
+        Interfaces: All
+        Services:
+        - OTService
+    ConfidentialityValue: Medium
+    AvailabilityValue: High
+  User0:
+    AWS_Info: []
+    image: windows_user_host1
+    info:
+      User0:
+        Interfaces: All
+    ConfidentialityValue: None
+    AvailabilityValue: None
+  User1:
+    AWS_Info: []
+    image: windows_user_host1
+    info:
+      Enterprise1:
+        Interfaces: IP Address
+      User1:
+        Interfaces: All
+    AvailabilityValue: None
+  User2:
+    AWS_Info: []
+    image: windows_user_host2
+    info:
+      Enterprise1:
+        Interfaces: IP Address
+      User2:
+        Interfaces: All
+    AvailabilityValue: None
+  User3:
+    AWS_Info: []
+    image: linux_user_host1
+    info:
+      Enterprise0:
+        Interfaces: IP Address
+      User3:
+        Interfaces: All
+    AvailabilityValue: None
+  User4:
+    AWS_Info: []
+    image: linux_user_host2
+    info:
+      Enterprise0:
+        Interfaces: IP Address
+      User4:
+        Interfaces: All
+    AvailabilityValue: None
+Subnets:
+  Enterprise:
+    Hosts:
+    - Enterprise0
+    - Enterprise1
+    - Enterprise2
+    - Defender
+    NACLs:
+      all:
+        in: all
+        out: all
+    Size: 3
+  Operational:
+    Hosts:
+    - Op_Server0
+    - Op_Host0
+    - Op_Host1
+    - Op_Host2
+    NACLs:
+      User:
+        in: None
+        out: all
+      all:
+        in: all
+        out: all
+    Size: 4
+  User:
+    Hosts:
+    - User0
+    - User1
+    - User2
+    - User3
+    - User4
+    NACLs:
+      all:
+        in: all
+        out: all
+    Size: 5
